@@ -1,38 +1,43 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Footer } from "@/components/Footer";
+import { SiteShell } from "@/components/SiteShell";
 import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Mukesh Ramanathan | Portfolio",
-  description: "Portfolio website for an electrical engineering and robotics student.",
-  icons: [
-    { rel: "icon", url: "/favicon.jpg", type: "image/jpeg" },
-    { rel: "shortcut icon", url: "/favicon.jpg", type: "image/jpeg" },
-    { rel: "apple-touch-icon", url: "/favicon.jpg" },
-  ],
+  description:
+    "Projects from Mukesh Ramanathan, a student interested in electrical engineering, robotics, and software.",
+  appleWebApp: { title: "Mukesh Ramanathan" },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = { themeColor: "#10140f" };
+
+const themeBootstrapScript = `
+  try {
+    const savedTheme = localStorage.getItem("biome");
+    if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+  } catch {
+    // Keep the default theme when browser storage is unavailable.
+  }
+`;
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
-        <meta name="apple-mobile-web-app-title" content="MyWebSite" />
-        <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon.png" />
-        <link rel="icon" type="image/png" sizes="32x32" href="/icon1.png" />
-        <link rel="icon" type="image/svg+xml" href="/icon0.svg" />
-        <link rel="shortcut icon" href="/favicon.ico" />
-        <link rel="manifest" href="/manifest.json" />
+        <script dangerouslySetInnerHTML={{ __html: themeBootstrapScript }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+          rel="stylesheet"
+        />
       </head>
-      <body className="flex min-h-full flex-col">
-        {children}
-        <Footer />
+      <body>
+        <SiteShell>
+          {children}
+          <Footer />
+        </SiteShell>
       </body>
     </html>
   );

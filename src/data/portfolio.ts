@@ -28,38 +28,57 @@ export const projects: Project[] = [
   {
     title: "FRCElectrical.org",
     description:
-      "I helped build FRCElectrical.org with other students and mentors. It is a free, open-source guide for FRC teams around the world. It has lessons on the control system, wiring and connection guides, tool and parts suggestions, and a handbook for teachers. We hope it helps teams learn electrical basics and find answers while they build. I feel lucky to be part of it and appreciate everyone who has shared ideas and feedback.",
+      "I help build FRCElectrical.org with other students and mentors. It’s a free, open-source site for FRC teams, with electrical lessons, wiring guides, tool and parts suggestions, and resources for teachers. I also help update the site and learn from feedback from the teams who use it.",
     stack: ["FRC", "Electrical Design", "Control Systems", "Debugging"],
     link: "https://github.com/FRCElectrical/FRCElectrical.org",
     website: "https://frcelectrical.org",
-    chiefDelphi: "https://www.chiefdelphi.com/t/introducing-frcelectrical-org-ai-free-high-quality-open-source-electrical-knowledge/522889",
+    chiefDelphi:
+      "https://www.chiefdelphi.com/t/introducing-frcelectrical-org-ai-free-high-quality-open-source-electrical-knowledge/522889",
+    preview: true,
+  },
+  {
+    title: "Lunaris360",
+    description:
+      "Lunaris360 is a site for exploring the Moon and learning from scientific data. It brings NASA and other national data into one place. Users can follow guided missions, look at landing sites and related data, or explore the lunar surface on their own. The goal is to help students, educators, researchers, and mission planners understand the Moon and plan future missions.",
+    stack: [
+      "Lunar Exploration",
+      "NASA Data",
+      "Interactive Visualization",
+      "Mission Planning",
+    ],
+    website: "https://www.lunaris360.earth/",
     preview: true,
   },
   {
     title: "Science Olympiad Build Captain Work",
     description:
-      "Science Olympiad is a team competition with events in science, engineering, and building. I helped my teammates prepare for Helicopter, Boomilever, Electric Vehicle, and Robot Tour. For Helicopter, we built a small model and changed its weight, balance, and rotors between test flights. For Boomilever, we designed and tested a light bridge. For Electric Vehicle, we built and adjusted a small car to meet the rules. For Robot Tour, we got a robot ready to follow a course. I learned a lot from my teammates and from designs that needed more work.",
-    stack: ["CAD", "Prototyping", "Mechanical Design", "Engineering Design Process"],
+      "I helped my teammates prepare for four Science Olympiad build events: Helicopter, Boomilever, Electric Vehicle, and Robot Tour. We built and tested a model helicopter, a light bridge, a small car, and a robot that followed a course. We had to adjust our designs often, and I learned from the versions that didn’t work.",
+    stack: [
+      "CAD",
+      "Prototyping",
+      "Mechanical Design",
+      "Engineering Design Process",
+    ],
     image: "/images/Helicopter-2025-Image.jpg",
   },
   {
     title: "Software Engineering Internship",
     description:
-      "I feel really lucky to have interned at Qualizeal and learned from its software engineering team. I helped build a web app that works with EEG (brainwave) data. We tested whether a convolutional neural network could sort the data into emotional states. I learned how the frontend and backend work together, how important it is to prepare data, and how to test a model. I was happy to help and thankful to the team for being patient and answering my questions.",
+      "At Qualizeal, I worked with the software team on a web app for EEG, or brainwave, data. We tested whether a convolutional neural network could sort the data into emotional states. I learned how the front end and back end fit together, and why careful data prep and testing matter.",
     stack: ["Python", "EEG Data", "CNN", "Machine Learning"],
     link: "https://github.com/Mukiewukie/EEG-Processing-Site-Internship",
   },
   {
     title: "Discord Bot Development",
     description:
-      "Built a Discord bot with custom commands and integrations to automate routine tasks and improve community engagement.",
+      "I built a Discord bot with custom commands and integrations that handle routine tasks and make the server easier to use.",
     stack: ["Python", "Discord API", "Asyncio"],
     image: "/images/discord-bot-screenshot.png",
   },
   {
     title: "AI Workforce Mobility Navigator",
     description:
-      "Helped build a site where people in Charlotte can look up growing job fields, find nearby training, and see how they might get there.",
+      "I helped build a site where people in Charlotte can explore growing job fields, find nearby training, and see how to get there.",
     stack: [
       "Next.js",
       "scikit-learn",
@@ -72,7 +91,7 @@ export const projects: Project[] = [
   {
     title: "FileAtlas / GreenCode Hack",
     description:
-      "Helped build a file tool that lets people search in everyday language, see how their files connect, organize them, and find duplicates.",
+      "Our team built a tool that lets people search for files in everyday language, see how files connect, organize documents, and find duplicates.",
     stack: [
       "Next.js",
       "Google Drive APIs",
@@ -85,7 +104,7 @@ export const projects: Project[] = [
   {
     title: "Hyperion Space App",
     description:
-      "Helped make an app that looks for unusual patterns in seismic data. It filters out extra noise and compares short-term and long-term changes.",
+      "I helped make an app that looks for unusual patterns in seismic data. It filters background noise and compares data from different time periods.",
     stack: [
       "Signal processing",
       "Bandpass filter",
@@ -98,7 +117,7 @@ export const projects: Project[] = [
   {
     title: "Aid Compass",
     description:
-      "Helped build a chat-based site to help people in North Carolina find disaster aid. It asks questions to find relevant programs and helps people track documents, deadlines, and next steps.",
+      "I helped build a chat-based site to help people in North Carolina find disaster aid. It asks questions to narrow down programs and keeps documents, deadlines, and next steps together.",
     stack: [
       "Next.js",
       "Claude API",
@@ -111,7 +130,7 @@ export const projects: Project[] = [
   {
     title: "mukiewukie.github.io",
     description:
-      "Wait, my portfolio made it into my portfolio. I built this site to share my projects and what I’m learning.",
+      "I built this site to share my projects and what I’m learning. Yes, I put my portfolio in my portfolio.",
     stack: [
       "Next.js",
       "React",
@@ -126,101 +145,107 @@ export const projects: Project[] = [
 
 export const experienceHighlights: Highlight[] = [
   {
-    title: "Programming & Software Development",
+    title: "Programming and Software Development",
     description: "",
     isParent: true,
   },
   {
-    title: "Software Engineering Internship @ Qualizeal",
+    title: "Software Engineering Intern at Qualizeal",
     description:
-      "I feel lucky to have interned at Qualizeal and learned from its software engineering team. I helped build a web app to work with EEG data and tested whether a convolutional neural network and SMOTE could sort it into emotional states. I learned how the front and back ends fit together, how to prepare data, and how to test a model. I’m thankful to the team for their help and glad I could contribute.",
+      "At Qualizeal, I worked on a web app for EEG data. I helped test whether a convolutional neural network and SMOTE could sort the data into emotional states. I learned how the front and back ends work together, and why careful data prep and testing matter.",
     indentLevel: 1,
   },
   {
     title: "Hackathon Projects",
     description:
-      "At hackathons, I’ve worked with teams to make AI apps, file tools, and space-data projects. I got to try ideas quickly, work with new people, and present what we made.",
+      "I’ve worked with new teammates on AI apps, file tools, and a space-data project. At hackathons, we have a short time to come up with an idea, build a working version, and show it to others.",
     indentLevel: 1,
   },
   {
-    title: "Founder & Core Contributor, FRCElectrical.org",
+    title: "Founder and Core Contributor of FRCElectrical.org",
     description:
-      "I helped start FRCElectrical.org with other students, mentors, and volunteers. We wanted FRC teams everywhere to have an easier time learning electrical basics. The free site has lessons on the control system, wiring and connection guides, tool suggestions, and a handbook for teachers. I help update the site and moderate Jimmy's Electrical Server. I’m thankful to everyone who shares ideas and feedback, and I hope more teams find it useful.",
+      "I helped start FRCElectrical.org with students, mentors, and volunteers so FRC teams could find electrical resources in one place. I help update the site and moderate Jimmy’s Electrical Server. We use feedback from teams to keep making the site better.",
     indentLevel: 1,
   },
   {
     title: "Personal Software Projects",
     description:
-      "I’ve made websites and small tools with Next.js, React, and Python. I’ve also connected projects to services like OpenAI and Firebase when we needed them.",
+      "I’ve built websites and smaller tools with Next.js, React, and Python. I’ve also connected projects to services like OpenAI and Firebase. I learn the most when I’m working on a real problem.",
     indentLevel: 1,
   },
   {
-    title: "Robotics & Engineering",
+    title: "Robotics and Engineering",
     description: "",
     isParent: true,
   },
   {
     title: "Engineering Captain, YETI 3506 Robotics",
     description:
-      "I’m thankful to be part of YETI 3506 as an engineering captain and driver. At the FIRST Robotics World Championship, I drove during the playoffs, and our alliance won the Hopper Division. During the season, I worked with my teammates to test and improve our robot. I learned a lot from them and from the teams we competed with.",
+      "I’m an engineering captain and driver with YETI 3506. I drove during the playoffs at the FIRST Robotics World Championship, where our alliance won the Hopper Division. During the season, my teammates and I tested our robot and made improvements. We learned from each other and from the teams we competed against.",
     indentLevel: 1,
     image: "/images/DSC_3879.jpg",
   },
   {
     title: "Founder, Treasurer, and Build Captain, Science Olympiad",
     description:
-      "I helped start my school's Science Olympiad program and was a build captain. I helped my teammates get ready for Helicopter, Boomilever, Electric Vehicle, and Robot Tour. We built and tested a small helicopter, made a light bridge, built and adjusted a small car, and got a robot ready to follow a course. For Helicopter, I helped change the model's weight, balance, and rotors between flights. I’m thankful to my teammates for teaching me a lot, especially when our first designs needed work.",
+      "I helped start my school’s Science Olympiad program and served as a build captain. My teammates and I prepared for Helicopter, Boomilever, Electric Vehicle, and Robot Tour. We built and tested each design, adjusting the helicopter’s weight, balance, and rotors between flights. Seeing our designs improve after a rough first try made the work worth it.",
     indentLevel: 1,
   },
   {
-    title: "Mentoring & Education",
+    title: "Mentoring and Education",
     description: "",
     isParent: true,
   },
   {
+    title: "Calculus School TA",
+    description:
+      "As a Calculus AB/BC teaching assistant, I helped students work through difficult concepts and answer questions during class. I also graded assignments and exams, and supported students as they practiced new topics.",
+    indentLevel: 1,
+  },
+  {
     title: "FLL/FTC Mentoring",
     description:
-      "I help FLL and FTC students learn the basics of robotics, programming, and how to build and test their ideas.",
+      "I help FLL and FTC students learn robotics and programming. We build and test their ideas together.",
     indentLevel: 1,
   },
   {
     title: "Kumon Assistant",
     description:
-      "I help students with math and reading and keep track of their work in KumonConnect.",
+      "I help students with math and reading and keep their assignments organized in KumonConnect.",
     indentLevel: 1,
   },
   {
     title: "Founder, School Model United Nations",
     description:
-      "I helped start my school's Model UN club and get students ready for conferences. We practice research, debate, and speaking in front of people. I’ve learned a lot from doing this with other students.",
+      "I helped start my school’s Model UN club and prepare students for conferences. We practice researching topics, making arguments, and speaking in front of others. I’m learning right alongside them.",
     indentLevel: 1,
   },
   {
     title: "Founder, School Envirothon Program",
     description:
-      "I helped start my school's Envirothon team and competed in regional and state events.",
+      "I helped start my school’s Envirothon team and competed with it at regional and state events.",
     indentLevel: 1,
   },
   {
-    title: "Leadership & Advocacy",
+    title: "Leadership and Advocacy",
     description: "",
     isParent: true,
   },
   {
     title: "SASA Advocate",
     description:
-      "I went to the state capitol and talked with lawmakers about why schools need support for science, technology, engineering, and math programs.",
+      "I visited the state capitol and spoke with lawmakers about supporting science, technology, engineering, and math programs in schools.",
     indentLevel: 1,
   },
   {
-    title: "Healthcare & Social Impact",
+    title: "Healthcare and Social Impact",
     description: "",
     isParent: true,
   },
   {
-    title: "Accessible Health Equity Committee Member @ Diphda Medical Company (4 years)",
+    title: "Accessible Health Equity Committee Member at Diphda Medical Company",
     description:
-      "I helped share health information with communities in India and Nigeria. I also helped keep an online store running where people could find affordable health products through Medicaid.",
+      "For four years, I’ve helped share health information with communities in India and Nigeria. I also supported an online store where people could find affordable health products through Medicaid.",
     indentLevel: 1,
   },
 ];
@@ -230,52 +255,129 @@ export const awards: Award[] = [
     title: "Division Winner, FIRST Robotics World Championship",
     group: "Robotics",
     category: "World Championship",
-    description: "I was our team's main driver in the top 32 out of 600 teams. Our alliance included teams from Australia, Canada, and Maine, and we won the Hopper Division.",
+    description:
+      "I was our team’s main driver, and we finished in the top 32 out of 600 teams. Our alliance included teams from Australia, Canada, and Maine. Together, we won the Hopper Division.",
   },
   {
     title: "Hopper Division Engineering Inspiration Award, FIRST Robotics World Championship",
     group: "Robotics",
     category: "World Championship · 1 of 74 teams",
-    description: "Our team was recognized for years of community work, including mentoring, demonstrations, and speaking up for STEM. We also won our division at the championship.",
+    description:
+      "The award recognized our team’s work in the community, including mentoring, demonstrations, and supporting STEM. We also won the Hopper Division that year.",
+  },
+  {
+    title: "Team Sustainability Award, FIRST Robotics World Championship",
+    group: "Robotics",
+    category: "World Championship",
   },
   {
     title: "1st Place, Optics Physics & Lab, Boyceville Invitational Science Olympiad",
     group: "Science Olympiad",
     category: "1 of 215 teams",
-    description: "I answered questions about light and vision, including eye diseases and refraction. I also did a lab about how light moves through a group of mirrors.",
+    description:
+      "The event covered light and vision, including eye diseases and how light bends. In the lab, we traced how light moved through a set of mirrors.",
   },
   {
     title: "1st Place, Chandrayaan Science Fair",
-    group: "Science Fair & Programming",
+    group: "Science Fair and Programming",
     category: "Science Fair",
-    description: "I researched the Chandrayaan rocket launch, built a working rover model and a smaller rocket replica, and presented my project to high school teams from across the state. It won first place.",
+    description:
+      "I researched the Chandrayaan launch, built a working rover and a smaller rocket model, and presented the project to high school teams from across the state. It won first place.",
   },
   {
     title: "1st Place, GreenCode Hackathon",
-    group: "Science Fair & Programming",
+    group: "Science Fair and Programming",
     category: "Programming · State level · 1 of 10 teams",
-    description: "My team made FileAtlas, a file site that connects to Google Drive. It can make project mind maps, find similar files, and keep them in sync.",
+    description:
+      "My team built FileAtlas, a Google Drive tool for making project mind maps, finding similar files, and keeping them in sync.",
   },
-  { title: "Verbal Commendation at MUNCH", group: "Club Competitions", category: "Model United Nations" },
-  { title: "Delegation Award, Carolinas Conference", group: "Club Competitions", category: "Model United Nations" },
-  { title: "1st Place, Optics, Boyceville Invitational", group: "Science Olympiad", category: "National level" },
-  { title: "3rd Place, Geological Mapping, 5th Place, Helicopter", group: "Science Olympiad", category: "Regionals" },
-  { title: "6th Place, Geological Mapping, 10th Place, Optics and Helicopter", group: "Science Olympiad", category: "States" },
-  { title: "Impact Award, Asheville Event", group: "Robotics", category: "Regional" },
-  { title: "Impact Award, DCMP", group: "Robotics", category: "State" },
-  { title: "6th Place, Envirothon", group: "Club Competitions", category: "Regionals" },
-  { title: "8th Place, Envirothon", group: "Club Competitions", category: "States" },
-  { title: "AutoCAD Certification", group: "Technical Recognition", category: "Technical certification" },
-  { title: "Software Engineering Internship Certification, Qualizeal", group: "Technical Recognition", category: "Professional certification" },
-  { title: "Cabarrus County Winner", group: "Robotics", category: "Regional" },
-  { title: "Elon District Winner", group: "Robotics", category: "Regional" },
-  { title: "Innovation in Controls", group: "Robotics", category: "Regional" },
-  { title: "6th Ranking", group: "Robotics", category: "States" },
-  { title: "4th Place, Envirothon", group: "Club Competitions", category: "Regionals" },
+  {
+    title: "Verbal Commendation at MUNCH",
+    group: "Club Competitions",
+    category: "Model United Nations",
+  },
+  {
+    title: "Delegation Award, Carolinas Conference",
+    group: "Club Competitions",
+    category: "Model United Nations",
+  },
+  {
+    title: "1st Place, Optics, Boyceville Invitational",
+    group: "Science Olympiad",
+    category: "National level",
+  },
+  {
+    title: "3rd Place, Geological Mapping, 5th Place, Helicopter",
+    group: "Science Olympiad",
+    category: "Regionals",
+  },
+  {
+    title: "6th Place, Geological Mapping, 10th Place, Optics and Helicopter",
+    group: "Science Olympiad",
+    category: "States",
+  },
+  {
+    title: "Impact Award, Asheville Event",
+    group: "Robotics",
+    category: "Regional",
+  },
+  {
+    title: "Impact Award, DCMP",
+    group: "Robotics",
+    category: "State",
+  },
+  {
+    title: "6th Place, Envirothon",
+    group: "Club Competitions",
+    category: "Regionals",
+  },
+  {
+    title: "8th Place, Envirothon",
+    group: "Club Competitions",
+    category: "States",
+  },
+  {
+    title: "AutoCAD Certification",
+    group: "Technical Recognition",
+    category: "Technical certification",
+  },
+  {
+    title: "Software Engineering Internship Certification, Qualizeal",
+    group: "Technical Recognition",
+    category: "Professional certification",
+  },
+  {
+    title: "Cabarrus County Winner",
+    group: "Robotics",
+    category: "Regional",
+  },
+  {
+    title: "Elon District Winner",
+    group: "Robotics",
+    category: "Regional",
+  },
+  {
+    title: "Innovation in Controls",
+    group: "Robotics",
+    category: "Regional",
+  },
+  {
+    title: "6th Ranking",
+    group: "Robotics",
+    category: "States",
+  },
+  {
+    title: "4th Place, Envirothon",
+    group: "Club Competitions",
+    category: "Regionals",
+  },
 ];
 
 export const contactLinks = [
   { label: "Email", href: "mailto:16mukeshr@gmail.com" },
   { label: "GitHub", href: "https://github.com/Mukiewukie" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/mukesh-ramanathan-6b0480280/" },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/mukesh-ramanathan-6b0480280/",
+  },
 ];

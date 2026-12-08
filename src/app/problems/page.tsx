@@ -1,38 +1,39 @@
-import Link from "next/link";
-import { NavBar } from "@/components/NavBar";
+import { TransitionLink } from "@/components/SiteShell";
 import { Section } from "@/components/Section";
 
 const problems = [
   {
     title: "Helping robot teams find clear instructions",
     description:
-      "FRC teams need good instructions for wiring their robots, but the information can be hard to find. I helped build FRCElectrical.org with other students and mentors. It is a free site with an intro course, wiring guides, tool suggestions, and materials for teachers. We hope teams around the world can use it to learn the basics and feel more confident working on their robots.",
+      "I know how frustrating it can be to look for an answer while wiring a robot. I helped build FRCElectrical.org with students and mentors to make those answers easier to find. The free site has lessons, wiring guides, tool suggestions, and resources for teachers. Our goal is to help teams find what they need and get back to building.",
   },
   {
     title: "Helping students find more opportunities",
     description:
-      "Not every student has the same chances to try STEM. I helped start Science Olympiad and Envirothon at my school so more students could take part in science and engineering events. I also worked on a project to help people in Charlotte find jobs, nearby training, and ways to get there. I hope to keep finding ways to make these opportunities easier to learn about and join.",
+      "It can be hard to get started if you don’t know what opportunities are available. I helped start Science Olympiad and Envirothon at my school. I also worked on a Charlotte project that brings together information about jobs, training, and transportation. I want to help more people find a good place to start.",
   },
   {
     title: "Learning by researching and testing",
     description:
-      "I've tried to answer questions in different projects. At Qualizeal, I helped work with EEG data and test if a computer model could sort emotional states. In Science Olympiad, my teammates and I built devices and tested them again and again. In a space-data project, I helped look for unusual patterns in seismic signals. These projects taught me to research carefully, test my ideas, and change things when they don't work. I'm thankful to the people who have helped me learn.",
+      "Some questions need more than a quick search. At Qualizeal, I worked with EEG data and helped test a model that sorted it into emotional states. In Science Olympiad, my teammates and I built and retested our designs. I also worked on a space-data project to look for unusual patterns in seismic signals. These projects taught me to check my assumptions, test carefully, and make changes when the results don’t match what I expected.",
   },
   {
     title: "Making lots of information easier to use",
     description:
-      "I've worked on a few projects that bring information together. The Workforce Mobility Navigator puts local job, training, and transportation details in one place. Aid Compass helps people look through disaster aid programs and keep track of what to do next. FileAtlas helps people find and organize their files. I'm learning to think about what people need to know and how a tool can make it easier to find.",
+      "I’ve worked on tools that help people sort through information. The Workforce Mobility Navigator puts local jobs, training, and transportation in one place. Aid Compass helps people find disaster aid and keep track of next steps. FileAtlas helps people search and organize files. These projects taught me to think about what people need to find first.",
   },
 ];
 
 export default function Problems() {
   return (
-    <div className="min-h-screen bg-white text-black">
-      <NavBar />
+    <div className="page">
       <main className="mx-auto flex max-w-6xl flex-col gap-16 px-6 py-24 lg:px-8">
         <Section id="problems" eyebrow="What I’m exploring" title="Projects start with a problem">
-          <p className="max-w-3xl text-lg leading-8 text-gray-600">
-            I&apos;m a high school student, and I&apos;m still learning how to turn ideas into useful projects. I care about helping more students try STEM, making robot instructions easier to find, and using research to answer questions.
+          <p className="max-w-3xl text-lg leading-8 text-[var(--muted)]">
+            I&apos;m still learning how to turn ideas into useful things. I keep
+            coming back to a few questions: How can more students try STEM? How
+            can robot teams find clear instructions? What can we learn from
+            careful research?
           </p>
         </Section>
 
@@ -43,16 +44,19 @@ export default function Problems() {
                 Problem 0{index + 1}
               </p>
               <h3 className="display mt-4 text-2xl font-bold">{problem.title}</h3>
-              <p className="mt-3 text-[15px] leading-7 text-gray-600">{problem.description}</p>
+              <p className="mt-3 text-[15px] leading-7 text-[var(--muted)]">{problem.description}</p>
             </article>
           ))}
         </div>
 
-        <p className="text-sm text-gray-600">
+        <p className="text-sm text-[var(--muted)]">
           Want to see the projects behind these examples?{" "}
-          <Link href="/projects" className="font-semibold underline decoration-[var(--signal)] decoration-2 underline-offset-4">
+          <TransitionLink
+            href="/projects"
+            className="font-semibold underline decoration-[var(--signal)] decoration-2 underline-offset-4"
+          >
             Browse my projects ↗
-          </Link>
+          </TransitionLink>
         </p>
       </main>
     </div>

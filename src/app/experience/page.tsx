@@ -1,39 +1,50 @@
-import { NavBar } from "@/components/NavBar";
 import { Section } from "@/components/Section";
 import { ExpandableImage } from "@/components/ExpandableImage";
 import { experienceHighlights, type Highlight } from "@/data/portfolio";
 
-const experienceGroups = experienceHighlights.reduce<
-  { title: string; items: Highlight[] }[]
->((groups, item) => {
+type ExperienceGroup = {
+  title: string;
+  items: Highlight[];
+};
+
+const experienceGroups = experienceHighlights.reduce<ExperienceGroup[]>((groups, item) => {
   if (item.isParent) {
     groups.push({ title: item.title, items: [] });
   } else {
-    groups[groups.length - 1]?.items.push(item);
+    const currentGroup = groups[groups.length - 1];
+    if (currentGroup) currentGroup.items.push(item);
   }
+
   return groups;
 }, []);
 
 export default function Experience() {
   return (
-    <div className="min-h-screen bg-white text-black">
-      <NavBar />
+    <div className="page">
       <main className="mx-auto flex max-w-6xl flex-col gap-24 px-6 py-24 lg:px-8">
-        <Section id="experience" eyebrow="Experience" title="Projects, teams, and what I’ve learned">
-          <div className="space-y-10">
+        <Section
+          id="experience"
+          eyebrow="Experience"
+          title="Things I’ve worked on and learned"
+        >
+          <div className="experience-timeline">
             {experienceGroups.map((group, groupIndex) => (
-              <section key={group.title} className="overflow-hidden border border-gray-200 bg-[#fafaf8]">
-                <div className="flex items-center gap-4 border-b border-gray-200 px-6 py-5 sm:px-8">
-                  <span className="mono text-xs text-[var(--signal)]">0{groupIndex + 1}</span>
-                  <h3 className="text-xl font-semibold sm:text-2xl">{group.title}</h3>
+              <section key={group.title} className="experience-group">
+                <div className="experience-heading">
+                  <span className="mono">0{groupIndex + 1}</span>
+                  <h3>{group.title}</h3>
                 </div>
-                <div className="grid gap-4 p-4 sm:grid-cols-2 sm:p-6">
+                <div className="experience-items">
                   {group.items.map((item) => (
-                    <article key={item.title} className="flex flex-col border border-gray-200 bg-white p-5 sm:p-6">
-                      <h4 className="text-lg font-semibold">{item.title}</h4>
-                      <p className="mt-3 flex-1 text-sm leading-7 text-gray-600">{item.description}</p>
+                    <article key={item.title} className="experience-card">
+                      <h4>{item.title}</h4>
+                      <p>{item.description}</p>
                       {item.image ? (
-                        <ExpandableImage src={item.image} alt={`${item.title} at a robotics event`} className="mt-5" />
+                        <ExpandableImage
+                          src={item.image}
+                          alt={`${item.title} at a robotics event`}
+                          className="mt-5"
+                        />
                       ) : null}
                     </article>
                   ))}

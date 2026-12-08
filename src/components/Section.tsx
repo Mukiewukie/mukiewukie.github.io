@@ -1,3 +1,5 @@
+import { PixelAvatar } from "@/components/PixelAvatar";
+
 type SectionProps = {
   id: string;
   eyebrow: string;
@@ -8,11 +10,12 @@ type SectionProps = {
 export function Section({ id, eyebrow, title, children }: SectionProps) {
   return (
     <section id={id}>
-      <div className="mb-8">
-        <p className="text-sm font-semibold uppercase tracking-[0.3em] text-gray-500">
-          {eyebrow}
-        </p>
-        <h2 className="mt-2 text-3xl font-semibold">{title}</h2>
+      <div className="sec-h">
+        <PixelAvatar head size={40} />
+        <div>
+          <p className="eyebrow">{eyebrow}</p>
+          <h2>{title}</h2>
+        </div>
       </div>
       {children}
     </section>
